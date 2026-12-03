@@ -1,5 +1,5 @@
 metadata:
-  name: grafana
+  name: renovate
 spec:
   tokenPolicies:
     - default
