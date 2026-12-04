@@ -6,6 +6,6 @@ spec:
     - cert-manager
   tokenTtlSeconds: 3600 # 1 hour
   serviceAccountNames:
-    - external-secrets
+    - cert-manager
   serviceAccountNamespaces:
-    - external-secrets
+    - cert-manager

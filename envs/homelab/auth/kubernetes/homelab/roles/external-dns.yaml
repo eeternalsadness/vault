@@ -6,6 +6,6 @@ spec:
     - external-dns
   tokenTtlSeconds: 3600 # 1 hour
   serviceAccountNames:
-    - external-secrets
+    - external-dns
   serviceAccountNamespaces:
-    - external-secrets
+    - external-dns

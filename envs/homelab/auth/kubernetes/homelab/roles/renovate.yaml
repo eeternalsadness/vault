@@ -6,6 +6,6 @@ spec:
     - renovate
   tokenTtlSeconds: 3600 # 1 hour
   serviceAccountNames:
-    - external-secrets
+    - mend-renovate-ce-sa
   serviceAccountNamespaces:
-    - external-secrets
+    - renovate
